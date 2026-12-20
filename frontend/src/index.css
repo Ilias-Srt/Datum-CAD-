@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Light Engineering Studio (Default) */
+:root,
+[data-theme='light'] {
+  --cad-bg: #eef1f6;
+  --cad-panel: #ffffff;
+  --cad-surface: #f7f9fc;
+  --cad-surface-hover: #edf2f8;
+  --cad-border: #d9dfe7;
+  --cad-border-strong: #c2cbd7;
+  --cad-text: #141923;
+  --cad-text-muted: #4b5565;
+  --cad-text-subtle: #788496;
+  --cad-accent: #2563eb;
+  --cad-accent-soft: rgba(37, 99, 235, 0.11);
+  --cad-hover: #60a5fa;
+  --cad-construction: #d97706;
+  --cad-constrained: #059669;
+  --cad-viewport-top: #f3f5f8;
+  --cad-viewport-bottom: #e2e7ee;
+  color-scheme: light;
+}
+
+/* Dark Workshop Theme */
+[data-theme='dark'] {
+  --cad-bg: #12151b;
+  --cad-panel: #1d212a;
+  --cad-surface: #15181e;
+  --cad-surface-hover: #252b37;
+  --cad-border: #2c3342;
+  --cad-border-strong: #3d465a;
+  --cad-text: #e8edf5;
+  --cad-text-muted: #a3afc2;
+  --cad-text-subtle: #6e7b91;
+  --cad-accent: #3b82f6;
+  --cad-accent-soft: rgba(59, 130, 246, 0.18);
+  --cad-hover: #60a5fa;
+  --cad-construction: #f59e0b;
+  --cad-constrained: #10b981;
+  --cad-viewport-top: #1c2029;
+  --cad-viewport-bottom: #12151b;
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  background-color: var(--cad-bg);
+  color: var(--cad-text);
+  font-family: 'Inter', 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+  font-size: 12px;
+}
+
+.font-mono-num {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.cad-viewport-bg {
+  background: linear-gradient(180deg, var(--cad-viewport-top) 0%, var(--cad-viewport-bottom) 100%);
+}
+
+/* Ultra-clean engineering scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--cad-border-strong);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--cad-text-subtle);
+}
